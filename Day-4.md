@@ -25,4 +25,4 @@ I reviewed the app:
 - add consistent CSS throughout all the views
 - fixed current feature tests and added new ones
 
-![Tests](https://files.slack.com/files-tmb/T03ALA7H4-FJXGL5B1A-1ff9c232eb/20190523_122823_1024.jpg)
+![tests](https://raw.githubusercontent.com/tsankhalpara/acebook-MVP/master/project-img/20190523_122823.jpg)
