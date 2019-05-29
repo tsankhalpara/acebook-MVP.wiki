@@ -1,7 +1,7 @@
 ## New client spec
 
 DESCRIPTION
-Users love your app so much they want to feel like they have their own space to manage on your social media platform!
+- Users love your app so much they want to feel like they have their own space to manage on your social media platform!
 
 ACCEPTANCE CRITERIA
 - User is redirected to their wall when they log in
@@ -19,7 +19,7 @@ FURTHER CHALLENGE:
 /:username
 
 BONUS CHALLENGE:
-A User can choose between two or more different fonts AND background colours for their wall
+- A User can choose between two or more different fonts AND background colours for their wall
 
 ## Plan
 - Break down new spec into user stories/smaller steps:
