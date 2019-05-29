@@ -13,4 +13,6 @@ BONUS:
 ## What we achieved
 
 - Now able to use username as URL suffix. The gem 'friendly_id' ( https://github.com/norman/friendly_id ) made this possible.
+- Added new users stories to readme.md
+
 
