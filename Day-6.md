@@ -25,7 +25,7 @@ BONUS CHALLENGE:
 - Break down new spec into user stories/smaller steps:
 - Create new page for personal wall
 - redirect to personal wall after login
-- prevent user from seeing any wall of not logged in
+- prevent user from seeing any wall if not logged in
 - redirect user to login page if URL invalid
 - update post table to include 'wall_owner_id'
 - acquire wall_owner_id from URL when creating new post
@@ -37,3 +37,5 @@ BONUS CHALLENGE:
 - update post table to include 'wall_owner_id'
 - acquire wall_owner_id from URL when creating new post
 - filter posts according to 'wall_owner_id' and current URL
+- prevent user from seeing any wall if not logged in
+- redirect user to login page if URL invalid
