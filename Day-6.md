@@ -4,18 +4,18 @@ DESCRIPTION
 Users love your app so much they want to feel like they have their own space to manage on your social media platform!
 
 ACCEPTANCE CRITERIA
-User is redirected to their wall when they log in
+- User is redirected to their wall when they log in
 /:user_id
-User can go to any /:user_id to see each user’s wall
-User can’t see any other user’s wall without logging in
-User is redirected to login page
-User can see other users’ wall when logged in
-User can post on any user’s wall and the post only appears on that user's wall
-User can not update or delete posts or comments apart from their own (on any wall)
+- User can go to any /:user_id to see each user’s wall
+- User can’t see any other user’s wall without logging in
+- User is redirected to login page
+- User can see other users’ wall when logged in
+- User can post on any user’s wall and the post only appears on that user's wall
+- User can not update or delete posts or comments apart from their own (on any wall)
 
 FURTHER CHALLENGE:
-If the User doesn't exist, handle requests to /:user_id by redirecting to a custom 404 page saying that the user doesn’t exist
-The User’s username can also be used to form the URL
+- If the User doesn't exist, handle requests to /:user_id by redirecting to a custom 404 page saying that the user doesn’t exist
+- The User’s username can also be used to form the URL
 /:username
 
 BONUS CHALLENGE:
