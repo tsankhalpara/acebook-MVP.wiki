@@ -12,7 +12,10 @@ BONUS:
 
 ## What we achieved
 
-- Now able to use username as URL suffix. The gem 'friendly_id' ( https://github.com/norman/friendly_id ) made this possible.
-- Added new users stories to readme.md
+- Now able to use username as URL suffix. Our program uses the URL ID (entered as a user name) as a parameter to search the users table for a matching name and returns the ID, which in turn can be matched against the 'wall_owner_id' in the posts table to render all relevant posts.
+- Welcome message is now specific to current user.
+- Custom error messages implemented
+- User index page made under '/users/all', to allow for easier navigation.
+- Added new user stories to readme.md.
 
 
