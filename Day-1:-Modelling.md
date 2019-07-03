@@ -1,10 +1,15 @@
 ## Plan
 
+Morning 
+
 In pairs: (30min time box)
+
 - write up user stories
 - domain modelling
 
-- afternoon mobbing to understand rails
+Afternoon 
+
+- mobbing to understand rails
 - Domain modelling
 - Set up learning documentation
 - Debrief
